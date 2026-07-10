@@ -1,0 +1,42 @@
+MEIJER SUPERMARKET SALES ANALYSIS PROJECT
+
+1. Project Title
+Meijer Supermarket Retail Sales Analysis
+
+2. Objective
+To analyze supermarket sales data and generate useful business insights.
+
+3. Tools Used
+- Python
+- Pandas
+- Matplotlib
+- VS Code
+
+4. Dataset Used
+Supermart Grocery Sales - Retail Analytics Dataset.csv
+
+5. Project Modules
+- Data Loading
+- Data Cleaning
+- Sales Analysis
+- Customer Analysis
+- Profit Analysis
+- Dashboard Creation
+
+6. Key Insights
+- Tamil Nadu has highest sales
+- Snacks category has high sales
+- Top customers identified
+- Category wise sales analyzed
+
+7. Output Generated
+- Cleaned Dataset
+- Sales Charts
+- Profit Charts
+- Dashboard Chart
+
+8. Conclusion
+The project helps understand customer behavior, sales performance, and profit trends using Python data analytics.
+path
+cd Meijer_Supermarket_Project\python_code
+python charts.py
